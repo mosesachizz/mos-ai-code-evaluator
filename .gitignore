@@ -1,0 +1,11 @@
+/target/
+**/target/
+/node_modules/
+webapp/dist/
+.env
+.DS_Store
+coverage/
+*.log
+
+**/node_modules/
+*.tsbuildinfo
